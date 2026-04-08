@@ -1,16 +1,49 @@
-## Hi there 👋
+# 👋 Hi, I'm Gourav Mittal
 
-<!--
-**gouravmit/gouravmit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 AI-Augmented Full Stack Engineer | GenAI | Python | React
 
-Here are some ideas to get you started:
+I build intelligent systems using LLMs, automation, and scalable backend architectures.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 About Me
+
+* 5+ years of experience in full-stack development
+* Specialized in Generative AI & LLM-based systems
+* Focused on building real-world AI products
+* Strong in backend architecture and APIs
+
+---
+
+## ⚡ Tech Stack
+
+Python • FastAPI • Django • React
+OpenAI • Prompt Engineering • Supabase
+PostgreSQL • MySQL
+
+---
+
+## 🚀 Featured Project
+
+🌍 **AI Portfolio (Interactive Experience)**
+👉 https://gouravmit.github.io/ai-portfolio-interactive/
+
+---
+
+## 🏆 Achievements
+
+* 🥇 Lovable.dev Excellence Award
+* 🏆 Best Team of the Quarter @ IDS Infotech
+
+---
+
+## 📫 Contact
+
+📧 [mittalgm007@gmail.com](mailto:mittalgm007@gmail.com)
+📍 Chandigarh, India
+
+---
+
+## ⚡ What Makes Me Different
+
+I don’t just write code — I build AI-powered products that solve real problems.
